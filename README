@@ -1,0 +1,11 @@
+A topology includes:
+
+ - 3 different networks
+ - IP calculations for every network, as well as assignable IPs based on the number of       required users in a network
+ - Switches configured for remote access with security in mind
+ - Routers configured with static routing, DHCP, SSH and proper security (in the limits imposed by the first CCNA module)
+ - A wireless router with a MAC-whitelist
+ - FTP, email, dns, syslog server in a separate network
+ - Properly tested services, all hosts communicate.
+ - Dynamic routing configured with EIGRP, OSPF, RIPv2
+ - Redundancy assured by the existence of multiple switches (access, distribution, core) with trunk and access link configuration
